@@ -1,11 +1,41 @@
 [
   {
-    "name": "Kabanyara RP",
+    "online": "500",
+    "maxonline": "505",
     "color": "FF0000",
-    "dopname": "BONUS",
+    "x2": "true",
+    "key": "1",
+    "name": "LITE",
+    "firstname": "Sochi",
+    "secondname": "",
+    "url": "sochi.blackrussia.online",
     "ip": "188.127.241.8",
-    "port": 1134,
-    "online": 0,
-    "maxonline": 10
+    "port": "1134"
+  },
+  {
+    "online": "500",
+    "maxonline": "505",
+    "color": "FF0000",
+    "x2": "true",
+    "key": "2",
+    "name": "LITE",
+    "firstname": "Makhachkala",
+    "secondname": "",
+    "url": "green.blackrussia.online",
+    "ip": "188.127.241.8",
+    "port": "1134"
+  },
+  {
+    "online": "500",
+    "maxonline": "505",
+    "color": "FF0000",
+    "x2": "true",
+    "key": "3",
+    "name": "LITE",
+    "firstname": "Grozny",
+    "secondname": "",
+    "url": "green.blackrussia.online",
+    "ip": "188.127.241.8",
+    "port": "1134"
   }
 ]
