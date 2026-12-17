@@ -9,8 +9,8 @@
     "firstname": "Sochi",
     "secondname": "",
     "url": "sochi.blackrussia.online",
-    "ip": "188.127.241.8",
-    "port": "1134"
+    "ip": "185.207.214.14",
+    "port": "2981"
   },
   {
     "online": "500",
@@ -22,8 +22,8 @@
     "firstname": "Makhachkala",
     "secondname": "",
     "url": "green.blackrussia.online",
-    "ip": "188.127.241.8",
-    "port": "1134"
+    "ip": "185.207.214.14",
+    "port": "2981"
   },
   {
     "online": "500",
@@ -35,7 +35,7 @@
     "firstname": "Grozny",
     "secondname": "",
     "url": "green.blackrussia.online",
-    "ip": "188.127.241.8",
-    "port": "1134"
+    "ip": "185.207.214.14",
+    "port": "2981"
   }
 ]
